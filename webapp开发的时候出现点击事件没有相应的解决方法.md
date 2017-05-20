@@ -15,4 +15,4 @@ mui('.mui-segmented-control').on('tap','.mui-control-item',function(){
 				 	console.log("触发了点击事件”");
 				 })
 
-
+错误的原因就是on后面的按钮标记写错了，把tap写成了tab。
